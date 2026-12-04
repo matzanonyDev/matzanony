@@ -56,8 +56,7 @@ module.exports = async (req, res) => {
     });
 
     const d = await r.json().catch(() => null);
-    if (!r.ok || !d) return res.status(502).json({ error: 'upstream', status: r.status });
-
+    if (!r.ok || !d) return res.status(200).json({ text: 'Groq Info: ' + (d?.error?.message || r.status) });
     const text = (d.choices?.[0]?.message?.content || '').trim();
     return res.status(200).json({ text: text || '(AI tidak memberi jawaban. Coba tanya dengan cara lain.)' });
   } catch (e) {

@@ -42,7 +42,7 @@ module.exports = async (req, res) => {
   }
 
   try {
- const r = await fetch('https://groq.com', {
+ const r = await fetch('https://groq.com' + '/openai/v1/chat/completions', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',

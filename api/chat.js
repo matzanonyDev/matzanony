@@ -45,7 +45,8 @@ module.exports = async (req, res) => {
     const r = await fetch('https://groq.com', {
       method: 'POST',
       headers: {
-        'Content-Type': 'application/json',        'Authorization': `Bearer ${key}`
+        'Content-Type': 'application/json',
+        'Authorization': `Bearer ${key}`
       },
       body: JSON.stringify({
         model: 'llama-3.3-70b-versatile',

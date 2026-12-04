@@ -42,7 +42,7 @@ module.exports = async (req, res) => {
   }
 
   try {
-    const r = await fetch('https://groq.com', {
+ const r = await fetch('https://groq.com', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
